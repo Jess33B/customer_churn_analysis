@@ -1,4 +1,3 @@
-Here is a clean, professional, and recruiter-ready version of your README without emojis and with stronger wording.
 
 ---
 
